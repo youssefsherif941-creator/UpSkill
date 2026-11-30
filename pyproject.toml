@@ -1,0 +1,21 @@
+[project]
+name = "upskill"
+version = "1.0.0"
+description = "UP Skill - university student app"
+requires-python = ">=3.11"
+dependencies = [
+    "flet",
+    "flet-video",
+    "segno",
+]
+
+[tool.flet]
+product = "UP Skill"
+org = "com.upskill"
+company = "UP Skill"
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
